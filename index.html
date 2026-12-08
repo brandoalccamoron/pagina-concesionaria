@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automotriz Aurora · Concesionaria de autos nuevos y seminuevos</title>
+  <meta name="description" content="Compra tu próximo auto en Automotriz Aurora. Vehículos nuevos y seminuevos certificados, financiamiento y prueba de manejo sin costo.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pagina="inicio">
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand__mark">A</span>
+        <span>Automotriz Aurora<small>Concesionaria</small></span>
+      </a>
+      <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+      <nav class="nav__links">
+        <a href="index.html" data-nav="inicio">Inicio</a>
+        <a href="catalogo.html" data-nav="catalogo">Catálogo</a>
+        <a href="nosotros.html" data-nav="nosotros">Nosotros</a>
+        <a href="contacto.html" data-nav="contacto">Contacto</a>
+        <span class="nav__cta">
+          <a class="btn btn--accent" href="prueba-de-manejo.html">Prueba de manejo</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div>
+        <span class="hero__badge"><span class="dot"></span> +120 autos disponibles</span>
+        <h1>Tu próximo auto está <span>más cerca</span> de lo que crees</h1>
+        <p class="hero__lead">
+          Autos nuevos y seminuevos certificados, con garantía, financiamiento a tu medida
+          y entrega el mismo día. Sin letras chiquitas.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--lg" href="catalogo.html">Ver catálogo</a>
+          <a class="btn btn--lg btn--light" href="prueba-de-manejo.html">Agendar prueba de manejo</a>
+        </div>
+        <div class="hero__stats">
+          <div><strong>120+</strong><span>Vehículos en stock</span></div>
+          <div><strong>4.9/5</strong><span>Calificación de clientes</span></div>
+          <div><strong>15 años</strong><span>De experiencia</span></div>
+        </div>
+      </div>
+      <div class="hero__media">
+        <img src="assets/img/hero.svg" alt="Auto deportivo en exhibición" width="1200" height="700">
+        <div class="hero__card">
+          <div>
+            <strong>Tesla Model 3</strong>
+            <span>Long Range · 2024</span>
+          </div>
+          <div class="price">$42,900</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BUSCADOR RÁPIDO ================= -->
+  <form class="quick-search" id="busqueda-rapida">
+    <label>
+      <span>Marca</span>
+      <select name="marca" id="qs-marca"><option value="">Todas</option></select>
+    </label>
+    <label>
+      <span>Tipo</span>
+      <select name="tipo" id="qs-tipo"><option value="">Todos</option></select>
+    </label>
+    <label>
+      <span>Presupuesto máximo</span>
+      <select name="max" id="qs-max">
+        <option value="">Sin límite</option>
+        <option value="20000">Hasta $20,000</option>
+        <option value="30000">Hasta $30,000</option>
+        <option value="40000">Hasta $40,000</option>
+        <option value="60000">Hasta $60,000</option>
+        <option value="100000">Hasta $100,000</option>
+      </select>
+    </label>
+    <label>
+      <span>Condición</span>
+      <select name="condicion" id="qs-condicion">
+        <option value="">Cualquiera</option>
+        <option value="Nuevo">Nuevo</option>
+        <option value="Seminuevo">Seminuevo</option>
+      </select>
+    </label>
+    <button class="btn" type="submit">Buscar autos</button>
+  </form>
+
+  <!-- ================= DESTACADOS ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Selección del mes</span>
+        <h2>Vehículos destacados</h2>
+        <p>Los modelos que más están pidiendo nuestros clientes, listos para entrega inmediata.</p>
+      </div>
+      <div class="grid-vehiculos" id="destacados"></div>
+      <div class="text-center mt-2">
+        <a class="btn btn--ghost" href="catalogo.html">Explorar todo el catálogo →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MARCAS ================= -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Multi-marca</span>
+        <h2>Las mejores marcas en un solo lugar</h2>
+        <p>Trabajamos con las marcas más confiables del mercado, todas con historial verificado.</p>
+      </div>
+      <div class="chips" id="marcas" style="justify-content:center"></div>
+    </div>
+  </section>
+
+  <!-- ================= POR QUÉ ELEGIRNOS ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Por qué elegirnos</span>
+        <h2>Comprar un auto no debería ser complicado</h2>
+        <p>Transparencia total en cada paso, desde la primera visita hasta la entrega de llaves.</p>
+      </div>
+      <div class="valores">
+        <div class="valor">
+          <div class="valor__icon">🔍</div>
+          <h3>Inspección de 150 puntos</h3>
+          <p>Cada seminuevo pasa por una revisión mecánica, estética y legal antes de publicarse.</p>
+        </div>
+        <div class="valor">
+          <div class="valor__icon">🛡️</div>
+          <h3>Garantía incluida</h3>
+          <p>Mínimo 12 meses de garantía en motor y transmisión, con opción de extendida.</p>
+        </div>
+        <div class="valor">
+          <div class="valor__icon">💳</div>
+          <h3>Financiamiento flexible</h3>
+          <p>Planes desde 12 hasta 72 meses. Hacemos la precalificación sin afectar tu historial.</p>
+        </div>
+        <div class="valor">
+          <div class="valor__icon">🔁</div>
+          <h3>Aceptamos tu auto</h3>
+          <p>Recibimos tu vehículo actual como parte de pago, con valuación gratuita el mismo día.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIOS ================= -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Testimonios</span>
+        <h2>Lo que dicen quienes ya manejaron con nosotros</h2>
+      </div>
+      <div class="valores">
+        <div class="valor">
+          <div class="valor__icon">★★★★★</div>
+          <h3>“Todo clarísimo desde el inicio”</h3>
+          <p>Me explicaron cada costo y en 3 días ya tenía mi SUV. El proceso más transparente que he visto.</p>
+          <p style="margin-top:.75rem;font-weight:650;color:var(--ink)">— Daniela R.</p>
+        </div>
+        <div class="valor">
+          <div class="valor__icon">★★★★★</div>
+          <h3>“Recibieron mi auto como parte de pago”</h3>
+          <p>Valuaron mi carro el mismo día y la diferencia fue mínima. Excelente trato del equipo.</p>
+          <p style="margin-top:.75rem;font-weight:650;color:var(--ink)">— Jorge M.</p>
+        </div>
+        <div class="valor">
+          <div class="valor__icon">★★★★★</div>
+          <h3>“La prueba de manejo me convenció”</h3>
+          <p>Pude probar dos modelos sin compromiso. Cero presión de venta y mucha honestidad.</p>
+          <p style="margin-top:.75rem;font-weight:650;color:var(--ink)">— Carla V.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <h2>¿Listo para manejar tu próximo auto?</h2>
+        <p>Agenda una prueba de manejo sin costo. Te contactamos en menos de 24 horas para confirmar horario.</p>
+        <div class="cta__actions">
+          <a class="btn btn--lg btn--accent" href="prueba-de-manejo.html">Agendar prueba de manejo</a>
+          <a class="btn btn--lg btn--light" href="contacto.html">Hablar con un asesor</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand__mark">A</span>
+            <span>Automotriz Aurora<small>Concesionaria</small></span>
+          </a>
+          <p class="footer-desc">Autos nuevos y seminuevos certificados con garantía real. Compra con confianza.</p>
+        </div>
+        <div>
+          <h3>Navegación</h3>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Servicios</h3>
+          <ul>
+            <li><a href="prueba-de-manejo.html">Prueba de manejo</a></li>
+            <li><a href="contacto.html">Financiamiento</a></li>
+            <li><a href="contacto.html">Valuación de tu auto</a></li>
+            <li><a href="contacto.html">Post-venta</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contacto</h3>
+          <ul>
+            <li><a href="tel:" data-info="telefono">+1 (555) 018-2244</a></li>
+            <li><a href="mailto:" data-info="email">ventas@automotrizaurora.com</a></li>
+            <li data-info="direccion">Av. Principal 1420, Zona Centro</li>
+            <li data-info="horario">Lun - Sáb · 9:00 a 19:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-anio>2026</span> Automotriz Aurora. Todos los derechos reservados.</span>
+        <span>Hecho con HTML, CSS y JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/inicio.js"></script>
+</body>
+</html>
